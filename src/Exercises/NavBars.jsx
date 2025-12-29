@@ -13,6 +13,7 @@ function NavBars() {
                     <Link to="/formvalues">FormValues</Link>
                     <Link to="/APIIntegration">API Integration</Link>
                     <Link to="/APIIntegrationUsers">Users</Link>
+                    <Link to="/Toggle">Toggle</Link>
                 </nav>
             </div>
         </>

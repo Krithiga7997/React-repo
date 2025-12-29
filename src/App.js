@@ -8,6 +8,7 @@ import FormValues from './Exercises/FormValues';
 import Home from './Exercises/Home';
 import APIIntegration from './Exercises/APIIntegration';
 import APIIntegrationUsers from './Exercises/APIIntegrationUsers';
+import Toggle from './Exercises/Toggle';
 
 function App() {
 
@@ -21,6 +22,7 @@ function App() {
         <Route path="/formvalues" element={<FormValues />} />
         <Route path="/APIIntegration" element={<APIIntegration />} />
         <Route path="/APIIntegrationUsers" element={<APIIntegrationUsers />} />
+        <Route path="/Toggle" element={<Toggle />} />
       </Routes>
 
     </div>
