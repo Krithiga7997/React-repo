@@ -9,6 +9,8 @@ import Home from './Exercises/Home';
 import APIIntegration from './Exercises/APIIntegration';
 import APIIntegrationUsers from './Exercises/APIIntegrationUsers';
 import Toggle from './Exercises/Toggle';
+import Parent from './Exercises/Parent';
+import Timer from './Exercises/Timer';
 
 function App() {
 
@@ -23,6 +25,8 @@ function App() {
         <Route path="/APIIntegration" element={<APIIntegration />} />
         <Route path="/APIIntegrationUsers" element={<APIIntegrationUsers />} />
         <Route path="/Toggle" element={<Toggle />} />
+        <Route path="/CallBack" element={<Parent />} />
+        <Route path="/Timer" element={<Timer />} />
       </Routes>
 
     </div>

@@ -14,6 +14,8 @@ function NavBars() {
                     <Link to="/APIIntegration">API Integration</Link>
                     <Link to="/APIIntegrationUsers">Users</Link>
                     <Link to="/Toggle">Toggle</Link>
+                    <Link to="/CallBack">CallBack</Link>
+                    <Link to="/Timer">Timer</Link>
                 </nav>
             </div>
         </>
